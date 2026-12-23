@@ -1,0 +1,5 @@
+# Streamlit Community Cloud runs from the repository root on Python 3.12.
+.
+streamlit>=1.53,<2
+pandas>=2.2,<3
+altair>=5.5,<6

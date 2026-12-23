@@ -1,0 +1,25 @@
+[server]
+maxUploadSize = 2
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[theme]
+base = "light"
+primaryColor = "#087e72"
+backgroundColor = "#f8f7fc"
+secondaryBackgroundColor = "#eeecf6"
+textColor = "#211f35"
+font = "sans-serif"
+baseRadius = "0.65rem"
+borderColor = "#dddae9"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#f4f2fa"
+secondaryBackgroundColor = "#ffffff"

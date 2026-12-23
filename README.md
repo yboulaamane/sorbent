@@ -81,6 +81,13 @@ ranking — see [how the score works](#how-the-score-works-and-its-sharp-edge).
 
 ## Using it
 
+### Streamlit interface
+
+For interactive triage of up to 1,000 records, see the [Streamlit app](app/README.md).
+On Streamlit Community Cloud choose `yboulaamane/sorbent`, branch `streamlit`, entry point
+`streamlit_app.py`, and Python 3.12. The interface uses the same chemistry pipeline
+as the API and runs without a separate service.
+
 ### Install
 
 Requires Python 3.12 or newer.
